@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <refs>
+        <image name="AUDIO_HANDSET.LA.11.0.R1" project="techpack/audio/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_AUDIO_HANDSET.LA.11.0.R1.00.00.00.000.131" targets="dummy"/>
+        <image name="BTFM.LA.2.0.R1" project="techpack/btfm/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_BTFM.LA.2.0.R1.00.00.00.000.086" targets="dummy"/>
+        <image name="CAMERA.LA.6.0.R1" project="techpack/camera/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_CAMERA.LA.6.0.R1.00.00.00.000.159" targets="dummy"/>
+        <image name="CV.LA.3.0.R1" project="techpack/cv/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_CV.LA.3.0.R1.00.00.00.000.087" targets="dummy"/>
+        <image name="DISPLAY.LA.6.0.R1" project="techpack/display/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_DISPLAY.LA.6.0.R1.00.00.00.000.181" targets="dummy"/>
+        <image name="GRAPHICS.LA.16.0.R1" project="techpack/graphics/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_GRAPHICS.LA.16.0.R1.00.00.00.000.110" targets="dummy"/>
+        <image name="HEXLP.LA.3.0.R1" project="techpack/hexlp/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_HEXLP.LA.3.0.R1.00.00.00.000.073" targets="dummy"/>
+        <image name="KERNEL.PLATFORM.5.0.R1" project="kernelplatform/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_LINUX_KERNEL.PLATFORM.5.0.R1.00.00.00.099.213" targets="dummy"/>
+        <image name="LA.QSSI.16.0.R1" project="la/system/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_LINUX_ANDROID_LA.QSSI.16.0.R1.11.00.00.1274.191" targets="dummy"/>
+        <image name="SENSORS.LA.6.0.R1" project="techpack/sensors/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_SENSORS.LA.6.0.R1.00.00.00.000.081" targets="dummy"/>
+        <image name="VIDEO_HANDSET.LA.1.1.R1" project="techpack/video/manifest" server="https://git.codelinaro.org/clo/private/la-vendor-16-2-0" tag="AU_TECHPACK_VIDEO_HANDSET.LA.1.1.R1.00.00.00.000.010" targets="dummy"/>
+        <image name="WLAN.LA.2.0.R3" project="techpack/wlan/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_WLAN.LA.2.0.R3.00.00.00.000.113" targets="dummy"/>
+    </refs>
+    <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la"/>
+    <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-la" name="device/qcom/common" path="device/qcom/common" revision="fc2f005df71002dbd7f6291c317d100a0fe77fc6" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel">
+        <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk"/>
+    </project>
+    <project remote="clo-la" name="device/qcom/sepolicy_vndr" path="device/qcom/sepolicy_vndr" revision="e066c9072075d29aa283d90bd730a27a47a21e36" upstream="refs/heads/sepolicy.vndr.lnx.16.0.r12-rel"/>
+    <project remote="clo-la" name="device/qcom/vendor-common" path="device/qcom/vendor-common" revision="9f28d4b43b3b7618901b15332dea370fe9c4f432" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="meta-qti-touch" path="disregard/poky/meta-qti-touch" revision="858503e0a92aa3068dc567e2867cffa60a026575" upstream="refs/heads/touch-kernel.lnx.11.0.r43-rel"/>
+    <project remote="clo-la" name="platform/hardware/qcom/bootctrl" path="hardware/qcom/bootctrl" revision="c17889ac207aeefc68e5fc08af14243f1342fa2d" upstream="refs/heads/android-core.lnx.16.0.r19-rel"/>
+    <project remote="clo-la" name="platform/hardware/qcom/gps" path="hardware/qcom/gps" revision="aba122be928ffc3572c7be7e1f36265d71a918fa" upstream="refs/heads/location.lnx.11.0.r26-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/gps-product-hal.mk" src="gps_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/gps-board.mk" src="gps_vendor_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/hardware/qcom/media" path="hardware/qcom/media" revision="4c6931846e09860f44433be4a4e316e5c88c9d3d" upstream="refs/heads/lnx.omx.core.1.0.r94-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/video-product.mk" src="product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/hardware/qcom/thermal" path="vendor/qcom/opensource/thermal-hal" revision="95b299016d2db7d0bbaa82dd8651a288b36ff3fb" upstream="refs/heads/ppat-corepower.lnx.16.0.r22-rel"/>
+    <project remote="clo-la" name="platform/vendor/nxp/opensource/driver" path="vendor/nxp/opensource/driver" revision="07f44d3afb64781844c3fab432b011766ef3845a" upstream="refs/heads/nfc-driver.lnx.16.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/nfc-kernel-dlkm-vendor-product.mk" src="nfc_kernel_dlkm_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/nfc-kernel-dlkm-vendor-board.mk" src="nfc_kernel_dlkm_vendor_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/nxp/opensource/halimpl" path="vendor/nxp/opensource/halimpl" revision="163d8cdc485b8e50ffc676d788852886292c2714" upstream="refs/heads/nfc-vendor.lnx.16.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/nfc-vendor-product.mk" src="nfc_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/nxp/opensource/hidlimpl" path="vendor/nxp/opensource/hidlimpl" revision="9d626db8cee427f6c7f07f7b4ed1a0aff93206d1" upstream="refs/heads/nfc-vendor.lnx.16.0.r13-rel"/>
+    <project remote="clo-la" name="platform/vendor/nxp/opensource/keymaster" path="vendor/nxp/opensource/keymaster" revision="f0c2400c34d8060d3def7fd6f4c2f32e291af523" upstream="refs/heads/ese-vendor.lnx.16.0.r15-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/javacard-vendor-board.mk" src="keymaster/javacard_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/javacard-vendor-product.mk" src="keymaster/javacard_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/keymint-vendor-board.mk" src="keymint/keymint_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/keymint-vendor-product.mk" src="keymint/keymint_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/weaver-vendor-board.mk" src="weaver/weaver_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/weaver-vendor-product.mk" src="weaver/weaver_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/nxp/opensource/libnfc_halimpl_extn" path="vendor/nxp/opensource/libnfc_halimpl_extn" revision="db75a3a29230c8f20ec156cf117620c6245aa844" upstream="refs/heads/nfc-vendor.lnx.16.0.r13-rel"/>
+    <project remote="clo-la" name="platform/vendor/opensource/dataipa" path="vendor/qcom/opensource/dataipa" revision="8482749ea1c76e95c9bd08736699079a2fc3cbfa" upstream="refs/heads/data-kernel.lnx.5.0.r21-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/dataipa_dlkm_vendor_board.mk" src="dataipa_dlkm_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dataipa_dlkm_vendor_product.mk" src="dataipa_dlkm_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dataipa_binary_vendor_product.mk" src="dataipa_binary_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/opensource/synx-kernel" path="vendor/qcom/opensource/synx-kernel" revision="c08565d059ac39946d8bdb69cc68c3c3d0bbdf35" upstream="refs/heads/synx-kernel.lnx.3.0.r26-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/synx_kernel_product.mk" src="synx_kernel_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/synx_kernel_board.mk" src="synx_kernel_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/opensource/touch-drivers" path="vendor/qcom/opensource/touch-drivers" revision="5dd212a5696b57f1a5ef654fad878a6db08d2f1e" upstream="refs/heads/touch-kernel.lnx.11.0.r43-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/touch_driver_board.mk" src="touch_driver_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/touch_driver_product.mk" src="touch_driver_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/avf-qcom" path="vendor/qcom/opensource/avf-qcom" revision="758752d0096579566eb8e96160f3b74c364dad50" upstream="refs/heads/android-core.lnx.16.0.r19-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/qc-avf-product.mk" src="product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/core-utils-vendor" path="vendor/qcom/opensource/core-utils-vendor" revision="a06ac1d7a81631d677c7d4c604926973f5c7c6f5" upstream="refs/heads/android-core.lnx.16.0.r19-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/coretech-tools" path="vendor/qcom/opensource/coretech-tools" revision="d7d90a3fc4ec9ff53a5a58e5ef2aba11935481eb" upstream="refs/heads/core-technologies.lnx.16.0.r24-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/coretech-tools_vendor-product.mk" src="vendor-product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/data-devicetree" path="vendor/qcom/opensource/data-devicetree" revision="db397e35a2e514507b045f24e565840bbcbf0c08" upstream="refs/heads/data.lnx.16.0.r17-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/data-ipa-cfg-mgr" path="vendor/qcom/opensource/data-ipa-cfg-mgr" revision="ea13bc5eea5677bb7efe721bca56dcb45245bc4c" upstream="refs/heads/data.lnx.16.0.r17-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/ipacm_vendor_product.mk" src="ipacm_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/data-kernel" path="vendor/qcom/opensource/data-kernel" revision="7f5de01dda4531090a0adb636ccdbd9d8b3a9ff8" upstream="refs/heads/data.lnx.16.0.r17-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/data_dlkm_vendor_board.mk" src="data_dlkm_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/data_dlkm_vendor_product.mk" src="data_dlkm_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/dataservices" path="vendor/qcom/opensource/dataservices" revision="b62db1d1f38fc1fd060b33ce456ed3b9c913db16" upstream="refs/heads/data.lnx.16.0.r17-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dataservices_vendor_product.mk" src="dataservices_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/dpm" path="vendor/qcom/opensource/dpm" revision="8c98e1d8b44806ee6765de339107f2f3cb64e427" upstream="refs/heads/data.lnx.16.0.r17-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/ecosw" path="vendor/qcom/opensource/ecosw" revision="add1dd9847897ce37e917ac4bcafc6f38d151eb1" upstream="refs/heads/android_ecosw.lnx.3.0.r42-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/eSE-devicetree" path="vendor/qcom/opensource/eSE-devicetree" revision="186d55c2197c06af55fd31a264bf19ae6b169c6f" upstream="refs/heads/sec-kernel.lnx.14.16.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/fingerprint" path="vendor/qcom/opensource/fingerprint" revision="a0258c7702fd6e92f4794d916251b24837599ddd" upstream="refs/heads/fingerprint-kernel.lnx.1.0.r7-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/fingerprint_vendor_board.mk" src="fingerprint_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/fingerprint_vendor_product.mk" src="fingerprint_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/fingerprint-devicetree" path="vendor/qcom/opensource/fingerprint-devicetree" revision="fd66ef4dda7e4b07fc9e9f0da0edea924e59fd78" upstream="refs/heads/fingerprint-kernel.lnx.1.0.r7-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/fst-manager" path="vendor/qcom/opensource/fst-manager" revision="be38150a98752facaacca7297aa214ecbed16cd8" upstream="refs/heads/wigig-vndr.lnx.12.0.r46-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/healthd-ext" path="vendor/qcom/opensource/healthd-ext" revision="2af02758cc1e54a7b10256be946f6300a54fd411" upstream="refs/heads/android-core.lnx.16.0.r19-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/health_product.mk" src="health-vendor-product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/lights" path="vendor/qcom/opensource/lights" revision="33f7873c3837bad7b8a1ffabfd54fcac9b203b32" upstream="refs/heads/core-technologies.lnx.16.0.r24-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/lights_product.mk" src="lights-vendor-product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/location" path="vendor/qcom/opensource/location" revision="d0bbd82205d502c4845fb2970b1965b093902110" upstream="refs/heads/location.lnx.11.0.r26-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/gps-product-opensource.mk" src="gps_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/mmc-utils" path="vendor/qcom/opensource/mmc-utils" revision="9b0d8ee1a4fa9e3a81fe2b135108dd60503fce92" upstream="refs/heads/core-technologies.lnx.16.0.r24-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/nfc-devicetree" path="vendor/qcom/opensource/nfc-devicetree" revision="daa3334872310f4c0e67424e76813e622b6b1235" upstream="refs/heads/nfc-devicetree.lnx.16.0.r15-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/power" path="vendor/qcom/opensource/power" revision="4539d68cc26a1055e5b205cc832a21c3ec920f04" upstream="refs/heads/power.lnx.9.0.r6-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/power-vendor-product.mk" src="power-vendor-product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/power-vendor-board.mk" src="power-vendor-board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/recovery-ext" path="vendor/qcom/opensource/recovery-ext" revision="9273339b0c227cd0cf82b5e20d41f9ea88bf9e82" upstream="refs/heads/android-core.lnx.16.0.r19-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/shortcut-fe" path="shortcut-fe" revision="214ece874ced71fcbeb2fbc0a218b0824be60c34" upstream="refs/heads/data.lnx.16.0.r17-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/synx-devicetree" path="vendor/qcom/opensource/synx-devicetree" revision="3884d2b65ca97ea57cc16c9b7f8a09d41978ae5c" upstream="refs/heads/synx-devicetree.lnx.2.1.r19-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/thermal-engine" path="vendor/qcom/opensource/thermal-engine" revision="3254395841b3d4dec4b309494dac256fe2c68aa4" upstream="refs/heads/android-core.lnx.16.0.r19-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/time-services" path="vendor/qcom/opensource/time-services" revision="ad0034fe57f81f44db01920af3d4161077ed5143" upstream="refs/heads/core-technologies.lnx.16.0.r24-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/tools" path="vendor/qcom/opensource/tools" revision="53e9f467ec4e6dfb78626796d34a47f3bc594671" upstream="refs/heads/opensource-tools.lnx.1.0.r404-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/ts_firmware" path="vendor/qcom/opensource/ts_firmware" revision="2880e2a020f48835fd225ca47ba3775f3126f204" upstream="refs/heads/touch.lnx.11.0.r34-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/ufs-tools" path="vendor/qcom/opensource/ufs-tools" revision="a0094851e8b240b42ea71748ec74164ad746d35b" upstream="refs/heads/core-technologies.lnx.16.0.r24-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/ufs-tools_vendor_product.mk" src="vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/usb" path="vendor/qcom/opensource/usb" revision="78dc9eaf0452ebde4d73ae78c2c7e034bfa3ac7f" upstream="refs/heads/core-technologies.lnx.16.0.r24-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/usb_vendor_product.mk" src="vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/vibrator" path="vendor/qcom/opensource/vibrator" revision="426afa3182332cf137a47d8344ed09ef8376489d" upstream="refs/heads/core-technologies.lnx.16.0.r24-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/vibrator_product.mk" src="vibrator-vendor-product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom-opensource/wigig" path="vendor/qcom/opensource/wigig" revision="5b1bdbbfdb2410cbe304fc402047df67604409a7" upstream="refs/heads/wigig-vndr.lnx.12.0.r46-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/blair" path="device/qcom/blair" revision="d79ad72acd991d143d55bb5f2348894f70a5aa02" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/canoe" path="device/qcom/canoe" revision="51f12b03563b8abf2007a1d0a78d05d51943364d" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/chora" path="device/qcom/chora" revision="521d107f42856b07d18aea72be2a1d7befcc2cb7" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/hamoa" path="device/qcom/hamoa" revision="12a6a94dd2fca3d51780033d373b8e7df076fe21" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/kalama" path="device/qcom/kalama" revision="54a35b7b42aaaf25665853271f83c16e5fda6798" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/datarmnet" path="vendor/qcom/opensource/datarmnet" revision="cf4d17e06844db937bbe7ca3e87e6498fd33f5f4" upstream="refs/heads/data-kernel.lnx.5.0.r21-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/datarmnet_dlkm_vendor_board.mk" src="datarmnet_dlkm_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/datarmnet_dlkm_vendor_product.mk" src="datarmnet_dlkm_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/datarmnet-ext" path="vendor/qcom/opensource/datarmnet-ext" revision="d52d68b98879b14a3ffa94d7a9ce748cbe2a5704" upstream="refs/heads/data-kernel.lnx.5.0.r21-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/datarmnet_ext_dlkm_vendor_board.mk" src="datarmnet_ext_dlkm_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/datarmnet_ext_dlkm_vendor_product.mk" src="datarmnet_ext_dlkm_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/dsp-devicetree" path="vendor/qcom/opensource/dsp-devicetree" revision="e7b85e4e656214aec84d3374cc49426e8b286112" upstream="refs/heads/dsp-kernel.lnx.3.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/dsp-kernel" path="vendor/qcom/opensource/dsp-kernel" revision="a5e174f3317cb9ea6cfda4e2d31cc47e3bb65e2b" upstream="refs/heads/dsp-kernel.lnx.3.0.r14-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/dsp_kernel_board.mk" src="dsp_kernel_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/dsp_kernel_product.mk" src="dsp_kernel_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/securemsm-devicetree" path="vendor/qcom/opensource/securemsm-devicetree" revision="d55217c2384342678f05cf9be7409d2f477e6354" upstream="refs/heads/sec-kernel.lnx.14.16.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/securemsm-kernel" path="vendor/qcom/opensource/securemsm-kernel" revision="88009d7abf6b92625c816cd8fe470bcdee6dc22d" upstream="refs/heads/sec-kernel.lnx.14.16.r14-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/securemsm_kernel_product_board.mk" src="securemsm_kernel_product_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/securemsm_kernel_vendor_board.mk" src="securemsm_kernel_vendor_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/spu-kernel" path="vendor/qcom/opensource/spu-kernel" revision="d6d06a5a06f35108aa24f153d873ea4f4cab1b43" upstream="refs/heads/spu-kernel.lnx.3.0.r15-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/spu_driver_board.mk" src="spu_driver_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/spu_driver_product.mk" src="spu_driver_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/qcom/pineapple" path="device/qcom/pineapple" revision="47f215cedc3334bb790e4e9f396307f2a4f20bf5" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/sun" path="device/qcom/sun" revision="7e569ab8a7961a4c26c9927a54f537c07c30fa3a" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/taro" path="device/qcom/taro" revision="2087c6f94baf16bc41f7eef50428117a91c2983e" upstream="refs/heads/qcom-devices.lnx.16.0.r14-rel"/>
+    <project remote="clo-la" name="platform/vendor/st/opensource/driver" path="vendor/st/opensource/driver" revision="8a547e597fb0cd5c7b4f898a9d098675df7d9d7c" upstream="refs/heads/nfc-st-driver.lnx.16.0.r13-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/nfc-kernel-dlkm-vendor-product-stm.mk" src="nfc_kernel_dlkm_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/nfc-kernel-dlkm-vendor-board-stm.mk" src="nfc_kernel_dlkm_vendor_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/st/opensource/eSE-driver" path="vendor/st/opensource/eSE-driver" revision="7f86ef7209234849dc0e75719160877137188ecf" upstream="refs/heads/sec-kernel.lnx.14.16.r14-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/ese_kernel_product.mk" src="ese_kernel_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/ese_kernel_board.mk" src="ese_kernel_board.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/st/opensource/halimpl" path="vendor/st/opensource/halimpl" revision="5b5c7f4878af1c9ef625e060e698814c90d39241" upstream="refs/heads/nfc-st-vendor.lnx.16.0.r12-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/nfc-vendor-product-stm.mk" src="nfc_vendor_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/st/opensource/keymaster" path="vendor/st/opensource/keymaster" revision="894d61bf7a8b023324f850293106128c236d08e7" upstream="refs/heads/ese-st-vendor.lnx.16.0.r14-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/keymint-stm-vendor-board.mk" src="keymint/keymint_stm_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/keymint-stm-vendor-product.mk" src="keymint/keymint_stm_vendor_product.mk"/>
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/weaver-stm-vendor-board.mk" src="weaver/weaver_stm_vendor_board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/weaver-stm-vendor-product.mk" src="weaver/weaver_stm_vendor_product.mk"/>
+    </project>
+</manifest>
